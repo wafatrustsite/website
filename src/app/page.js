@@ -37,10 +37,7 @@ export default function Home() {
               <span className="subtitle" style={{ color: 'var(--color-primary)', fontWeight: 600, letterSpacing: '2px', textTransform: 'uppercase' }}>Wafa Educational &amp; Charitable Trust</span>
               <h2>We're here to help them</h2>
               <p>
-                At Wafa Educational & Charitable Trust, our mission is to empower, educate, and 
-                uplift communities across our nation through holistic, sustainable, and 
-                compassionate initiatives. We are committed to making a meaningful and lasting 
-                impact on the lives of the underprivileged, marginalized, and underserved.
+                Wafa Educational &amp; Charitable Trust is a national charitable institution whose main purpose is to equip young children of the nation with religious and modern education and Islamic morals, establish active Maktabs, and provide industry and craft training for halal occupation. We also provide economic support for widows, orphans, and the poor, medical assistance for indigent patients, scholarships for higher and professional education, water management through borewells and hand pumps, and marriage assistance for disadvantaged girls.
               </p>
               <div className="about-features">
                 <div className="about-feature">

@@ -39,6 +39,35 @@ export default function AboutPage() {
               <li><strong>Community Development:</strong> Providing food, shelter, and empowerment programs for marginalized groups.</li>
             </ul>
 
+            <h3>Founder &amp; Chairman&apos;s Message</h3>
+            <div style={{ background: 'var(--color-bg-alt)', padding: '2rem', borderRadius: 'var(--radius-lg)', borderLeft: '4px solid var(--color-primary)', margin: '1.5rem 0' }}>
+              <p><strong>Dear Friends, Respected Supporters, Donors and Well-wishers,</strong></p>
+              <p><strong>Assalamu Alaikum, Rahmatullahi Wa Barakatuh!</strong></p>
+              <p>
+                It is a matter of great joy and honor for us that &ldquo;Wafa Educational and Charitable Trust&rdquo; continues its services for the betterment of society. Our goal is to bring positive changes in the fields of education, health, and welfare so that every individual can live a dignified life.
+              </p>
+              <p>
+                Alhamdulillah, so far hundreds of orphans and needy children have been provided with educational opportunities, widows and deserving families are being supported, and youth are being provided with employment opportunities through technical training. We are determined to further expand the scope of these services and reach every needy person.
+              </p>
+              <p>
+                Alhamdulillah, through our efforts, many orphans have been provided with educational opportunities, and financial assistance is being provided to needy families. We are determined to start more scholarships, medical facilities and technical training programs so that the poor and helpless people can become independent.
+              </p>
+              <p>
+                Since our inception, we have achieved many notable milestones, including educational sponsorship of orphans and needy children, financial assistance to widows and deserving families, and provision of facilities in the health sector. Through our training programs, we are providing better employment opportunities by making the youth skilled, so that they can become independent and live a dignified life.
+              </p>
+              <p>
+                We are proud that despite our limited resources, with the grace and mercy of Allah and the help of philanthropists like you, we have adorned hundreds of orphans and needy children with the jewel of education, sponsored widows and destitute families, and provided health and employment opportunities. We are determined to expand these services further and reach every needy person.
+              </p>
+              <p>
+                All these achievements are the result of your cooperation and prayers. I request you all to stay with us in this mission and make it more successful through your prayers, cooperation, and financial assistance. May Allah grant us more success in serving the people. Amen.
+              </p>
+              <p style={{ marginBottom: 0 }}>
+                And peace,<br />
+                <strong>Mohammad Shakir Wafa</strong><br />
+                Chairman, Wafa Educational and Charitable Trust
+              </p>
+            </div>
+
             <div style={{ marginTop: '3rem', textAlign: 'center' }}>
               <Link href="/mission" className="btn btn-primary" style={{ marginRight: '1rem' }}>
                 Our Mission

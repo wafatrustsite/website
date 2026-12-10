@@ -20,7 +20,7 @@ export const PROJECTS = [
     categoryColor: '#0284c7',
     image: '/assets/project-hand-pump.jpg',
     description: 'Installing deep hand pumps directly in front of underserved rural communities to alleviate daily struggles for water.',
-    serviceSlug: 'water-well-for-needy-place',
+    serviceSlug: 'hand-pump-water-for-life',
   },
   {
     id: 'wazu-khana-build',
@@ -65,7 +65,7 @@ export const PROJECTS = [
     categoryColor: '#0ea5e9',
     image: '/assets/project-water-tanker.jpg',
     description: 'Deploying dedicated water tankers delivering hundreds of liters of drinking water directly to villages facing water shortage.',
-    serviceSlug: 'water-well-for-needy-place',
+    serviceSlug: 'water-tanker-supply',
   },
   {
     id: 'house-build',

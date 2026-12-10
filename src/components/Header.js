@@ -6,19 +6,28 @@ import Image from 'next/image';
 
 const services = [
   { slug: 'water-well-for-needy-place', title: 'Water Well for Needy Place' },
+  { slug: 'hand-pump-water-for-life', title: 'Handpump for Needy Places' },
+  { slug: 'water-tanker-supply', title: 'Water Supply Through Tankers' },
   { slug: 'masjid-madrasa-build', title: 'Masjid / Madrasa Build' },
   { slug: 'wazu-khana-build', title: 'Wazu Khana Build' },
   { slug: 'quran-e-kareem-distribution-2', title: 'Quran e Kareem Distribution' },
+  { slug: 'maktab-deeniyat', title: 'Maktab Deeniyat' },
+  { slug: 'scholarship-higher-education', title: 'Scholarship for Higher Education' },
+  { slug: 'teachers-sponsorship-program', title: 'Teachers Sponsorship Program' },
   { slug: 'blankets-winter-distribution', title: 'Blankets Winter Distribution' },
   { slug: 'tricycle-distribution', title: 'Tricycle Distribution' },
   { slug: 'wheelchair-distribution', title: 'Wheelchair Distribution' },
   { slug: 'free-food-distribution', title: 'Free Food Distribution' },
   { slug: 'free-distribution-of-ration-kit', title: 'Free Distribution of Ration Kit' },
+  { slug: 'iftar-for-ramadan', title: 'Iftar for Ramadan' },
   { slug: 'widows-help', title: 'Widows Help' },
+  { slug: 'support-for-orphans', title: 'Support for Orphans' },
   { slug: 'poor-family-help', title: 'Poor Family Help' },
   { slug: 'poor-girl-marriage-help', title: 'Poor Girl Marriage Help' },
+  { slug: 'medical-assistance-program', title: 'Medical Assistance Program' },
+  { slug: 'financial-assistance-program', title: 'Financial Assistance Program' },
+  { slug: 'small-business-program', title: 'Small Business (Halal Livelihood)' },
   { slug: 'house-build', title: 'House Build' },
-  { slug: 'maktab-deeniyat', title: 'Maktab Deeniyat' },
   { slug: 'sewing-machine-distribution', title: 'Sewing Machine Distribution' },
   { slug: 'distribution-of-benches-and-mats', title: 'Distribution of Benches and Mats' },
   { slug: 'madrasa-anwar-e-hira-lilbanat', title: 'Madrasa Anwar e Hira Lilbanat' },
@@ -49,9 +58,9 @@ export default function Header() {
             </a>
           </div>
           <div className="topbar-right topbar-social">
-            <a href="https://www.facebook.com/wafatrust" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
-            <a href="https://www.instagram.com/wafa_trust/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
-            <a href="https://www.youtube.com/@wafatrust" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
+            <a href="https://www.facebook.com/wafatrust.india?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+            <a href="https://www.instagram.com/invites/contact/?igsh=tgm5bn6b38sp&utm_content=2jv0wdf" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+            <a href="https://youtube.com/@wafatrustindia?si=7Jp950cnFD95qHKM" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a>
             <a href="https://wa.me/919813893744" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">wa</a>
           </div>
         </div>

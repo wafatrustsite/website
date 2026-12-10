@@ -57,7 +57,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.borewell || '1,160'} +
+              {counters?.borewell || '1,167'} +
             </div>
             <div className="counter-white-label">
               Borewell/<br />Water well
@@ -88,7 +88,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.handpump || '823'} +
+              {counters?.handpump || '832'} +
             </div>
             <div className="counter-white-label">
               Handpump
@@ -124,7 +124,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.masjid || '181'} +
+              {counters?.masjid || '183'} +
             </div>
             <div className="counter-white-label">
               Masjid
@@ -150,7 +150,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.foods || '15,885'} +
+              {counters?.foods || '16,087'} +
             </div>
             <div className="counter-white-label">
               Foods
