@@ -1,31 +1,10 @@
 'use client';
 
-import { useState, useEffect, useRef } from 'react';
+import CountUp from './CountUp';
 
 export default function CounterSection({ counters }) {
-  const [isVisible, setIsVisible] = useState(false);
-  const sectionRef = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setIsVisible(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.1 }
-    );
-
-    if (sectionRef.current) {
-      observer.observe(sectionRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
-
   return (
-    <section className="counters-white" ref={sectionRef}>
+    <section className="counters-white">
       <div className="container">
         <div className="counters-white-grid">
           {/* 1. Borewell / Water Well */}
@@ -57,7 +36,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.borewell || '1,167'} +
+              <CountUp value={counters?.borewell || '1,167'} suffix=" +" />
             </div>
             <div className="counter-white-label">
               Borewell/<br />Water well
@@ -88,7 +67,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.handpump || '832'} +
+              <CountUp value={counters?.handpump || '832'} suffix=" +" />
             </div>
             <div className="counter-white-label">
               Handpump
@@ -124,7 +103,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.masjid || '183'} +
+              <CountUp value={counters?.masjid || '183'} suffix=" +" />
             </div>
             <div className="counter-white-label">
               Masjid
@@ -150,7 +129,7 @@ export default function CounterSection({ counters }) {
               </svg>
             </div>
             <div className="counter-white-number">
-              {counters?.foods || '16,087'} +
+              <CountUp value={counters?.foods || '16,087'} suffix=" +" />
             </div>
             <div className="counter-white-label">
               Foods
