@@ -94,7 +94,14 @@ export default function Footer() {
               <li>
                 <span className="icon">✉️</span>
                 <div>
-                  <p><a href="mailto:wafatrustindia@gmail.com" style={{ color: 'inherit' }}>wafatrustindia@gmail.com</a></p>
+                  <p style={{ marginBottom: '0.25rem' }}>
+                    Donations &amp; General:{' '}
+                    <a href="mailto:wafatrustindia@gmail.com" style={{ color: 'inherit' }}>wafatrustindia@gmail.com</a>
+                  </p>
+                  <p>
+                    Operations &amp; Admin:{' '}
+                    <a href="mailto:wafatrust011@gmail.com" style={{ color: 'inherit' }}>wafatrust011@gmail.com</a>
+                  </p>
                 </div>
               </li>
             </ul>

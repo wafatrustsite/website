@@ -51,7 +51,14 @@ export default function ContactPage() {
                 <div className="icon">✉️</div>
                 <div>
                   <h4>Email Address</h4>
-                  <p><a href={`mailto:${SITE_INFO.email}`} style={{ color: 'inherit' }}>{SITE_INFO.email}</a></p>
+                  <p style={{ marginBottom: '0.25rem' }}>
+                    Donations &amp; General:{' '}
+                    <a href={`mailto:${SITE_INFO.email}`} style={{ color: 'inherit' }}>{SITE_INFO.email}</a>
+                  </p>
+                  <p>
+                    Operations &amp; Admin:{' '}
+                    <a href={`mailto:${SITE_INFO.secondaryEmail}`} style={{ color: 'inherit' }}>{SITE_INFO.secondaryEmail}</a>
+                  </p>
                 </div>
               </div>
 

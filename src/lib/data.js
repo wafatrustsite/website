@@ -150,6 +150,7 @@ export const SITE_INFO = {
     'Wafa Educational And Charitable Trust is a national charitable institution dedicated to empowering, educating, and uplifting communities across India through sustainable and compassionate initiatives.',
   phone: '+91 98138 93744',
   email: 'wafatrustindia@gmail.com',
+  secondaryEmail: 'wafatrust011@gmail.com',
   address:
     'Village & Post Office Gulalta, Tehsil Punhana, District Nuh, Haryana - 122508',
   social: {

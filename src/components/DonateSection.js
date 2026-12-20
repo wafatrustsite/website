@@ -356,9 +356,16 @@ export default function DonateSection() {
             are eligible for 50% tax exemption under Section 80G of the Income Tax Act, 1961.
             Please send your PAN card and donation screenshot on WhatsApp to receive your official 80G receipt.
           </p>
-          <div style={{ display: 'inline-flex', gap: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text)', fontWeight: 600 }}>
+          <div style={{ display: 'inline-flex', flexWrap: 'wrap', justifyContent: 'center', gap: '1.5rem', fontSize: '0.9rem', color: 'var(--color-text)', fontWeight: 600 }}>
             <span>📞 Helpline: +91 98138 93744</span>
-            <span>✉️ Email: wafatrustindia@gmail.com</span>
+            <span>
+              ✉️ Donations &amp; General:{' '}
+              <a href="mailto:wafatrustindia@gmail.com" style={{ color: 'inherit' }}>wafatrustindia@gmail.com</a>
+            </span>
+            <span>
+              ✉️ Operations &amp; Admin:{' '}
+              <a href="mailto:wafatrust011@gmail.com" style={{ color: 'inherit' }}>wafatrust011@gmail.com</a>
+            </span>
             <span>📍 Punhana, Nuh, Haryana</span>
           </div>
         </div>

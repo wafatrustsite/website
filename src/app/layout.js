@@ -109,6 +109,20 @@ export default function RootLayout({ children }) {
               description: SITE_INFO.description,
               telephone: SITE_INFO.phone,
               email: SITE_INFO.email,
+              contactPoint: [
+                {
+                  '@type': 'ContactPoint',
+                  contactType: 'Donations & General',
+                  email: SITE_INFO.email,
+                  telephone: SITE_INFO.phone,
+                },
+                {
+                  '@type': 'ContactPoint',
+                  contactType: 'Operations & Admin',
+                  email: SITE_INFO.secondaryEmail,
+                  telephone: SITE_INFO.phone,
+                },
+              ],
               address: {
                 '@type': 'PostalAddress',
                 streetAddress: SITE_INFO.address,
